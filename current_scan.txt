@@ -1,0 +1,17 @@
+/usr/bin/chage
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/crontab
+/usr/bin/fusermount
+/usr/bin/fusermount3
+/usr/bin/gpasswd
+/usr/bin/ksu
+/usr/bin/mount
+/usr/bin/mount.cifs
+/usr/bin/newgrp
+/usr/bin/passwd
+/usr/bin/pkexec
+/usr/bin/su
+/usr/bin/sudo
+/usr/bin/umount
+/usr/bin/unix_chkpwd
